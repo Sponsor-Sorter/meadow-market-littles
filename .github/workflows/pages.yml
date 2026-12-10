@@ -1,0 +1,63 @@
+name: Stage accepted website partition
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify partitioner
+        run: python3 -m unittest -q test_split_artifact.py
+      - name: Download exact accepted rendered artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 2 \
+            --header "Authorization: Bearer $GH_TOKEN" \
+            --header "Accept: application/vnd.github+json" \
+            --output "$RUNNER_TEMP/accepted.zip" \
+            "https://api.github.com/repos/Sponsor-Sorter/Demo/actions/artifacts/16267456473/zip"
+      - name: Verify and partition original bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE="$(python3 -c "import json; print(json.load(open('deployment.json'))['site'])")"
+          python3 split_artifact.py "$RUNNER_TEMP/accepted.zip" baseline.json "$SITE" _site
+          tar --directory _site --format=ustar -cf "$RUNNER_TEMP/artifact.tar" .
+          test "$(stat -c %s "$RUNNER_TEMP/artifact.tar")" -lt 950000000
+      - name: Upload exact partition for Pages
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
+  deploy:
+    needs: stage
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy staged partition
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+
