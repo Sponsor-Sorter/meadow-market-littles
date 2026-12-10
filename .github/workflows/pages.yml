@@ -1,5 +1,8 @@
 name: Publish verified static website
 on:
+  push:
+    branches: [main]
+    paths: [deployment.json]
   workflow_dispatch:
 permissions:
   contents: read
