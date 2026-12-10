@@ -1,4 +1,4 @@
-name: Stage accepted website partition
+name: Publish verified static website
 on:
   workflow_dispatch:
 permissions:
@@ -7,39 +7,67 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  stage:
+  package:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
-      contents: read
+      contents: write
       actions: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
-      - name: Verify partitioner
-        run: python3 -m unittest -q test_split_artifact.py
-      - name: Download exact accepted rendered artifact
+      - name: Verify integrity, isolation and overlay guards
+        run: python3 -m unittest -q test_split_artifact.py test_materialize.py
+      - name: Read pinned deployment source
+        id: source
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          c=json.load(open('deployment.json')); i=c['input']
+          assert i['kind'] in ('actions','release')
+          assert c['site'] in ('root','frontlines','meadow-and-market','meadow-market-littles')
+          assert re.fullmatch(r'[a-z0-9][a-z0-9._-]{0,79}',c['release_tag'])
+          assert re.fullmatch(r'[0-9a-f]{64}',i['sha256']) and 0 < i['bytes'] < 950000000
+          source=str(i['id']) if i['kind']=='actions' else i['tag']
+          assert source.isdecimal() if i['kind']=='actions' else re.fullmatch(r'[a-z0-9][a-z0-9._-]{0,79}',source)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('kind='+i['kind']+'\nsource='+source+'\ntag='+c['release_tag']+'\n')
+          PY
+      - name: Fetch only the pinned deployment package
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
+          KIND: ${{ steps.source.outputs.kind }}
+          SOURCE: ${{ steps.source.outputs.source }}
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --location --retry 2 \
-            --header "Authorization: Bearer $GH_TOKEN" \
-            --header "Accept: application/vnd.github+json" \
-            --output "$RUNNER_TEMP/accepted.zip" \
-            "https://api.github.com/repos/Sponsor-Sorter/Demo/actions/artifacts/16267456473/zip"
-      - name: Verify and partition original bytes
-        shell: bash
+          if [ "$KIND" = actions ]; then
+            curl --fail --silent --show-error --location --retry 2 --header "Authorization: Bearer $GH_TOKEN" --header "Accept: application/vnd.github+json" --output "$RUNNER_TEMP/source.bin" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$SOURCE/zip"
+          else
+            curl --fail --silent --show-error --location --retry 2 --output "$RUNNER_TEMP/source.bin" "https://github.com/$GITHUB_REPOSITORY/releases/download/$SOURCE/artifact.tar"
+          fi
+      - name: Validate every byte and apply explicit qualified source changes
         run: |
           set -euo pipefail
-          SITE="$(python3 -c "import json; print(json.load(open('deployment.json'))['site'])")"
-          python3 split_artifact.py "$RUNNER_TEMP/accepted.zip" baseline.json "$SITE" _site
-          tar --directory _site --format=ustar -cf "$RUNNER_TEMP/artifact.tar" .
+          python3 materialize.py "$RUNNER_TEMP/source.bin" deployment.json _site
+          tar --directory _site --sort=name --mtime=@0 --owner=0 --group=0 --numeric-owner --format=ustar -cf "$RUNNER_TEMP/artifact.tar" .
           test "$(stat -c %s "$RUNNER_TEMP/artifact.tar")" -lt 950000000
-      - name: Upload exact partition for Pages
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+          sha256sum "$RUNNER_TEMP/artifact.tar"
+      - name: Publish the normal durable deployment source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.source.outputs.tag }}
+        run: |
+          set -euo pipefail
+          SHA="$(sha256sum "$RUNNER_TEMP/artifact.tar" | cut -d' ' -f1)"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            REMOTE="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" --jq '.assets[] | select(.name=="artifact.tar") | .digest')"
+            test "$REMOTE" = "sha256:$SHA"
+          else
+            gh release create "$TAG" "$RUNNER_TEMP/artifact.tar" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Verified static deployment $TAG" --notes "Hash-verified deployable website source. Canonical source remains Sponsor-Sorter/Demo; normal deployment package, no game/account/save changes."
+          fi
+          printf 'Deployment package: %s/releases/download/%s/artifact.tar\nSHA256: %s\n' "https://github.com/$GITHUB_REPOSITORY" "$TAG" "$SHA" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: github-pages
           path: ${{ runner.temp }}/artifact.tar
@@ -47,7 +75,7 @@ jobs:
           if-no-files-found: error
           compression-level: 0
   deploy:
-    needs: stage
+    needs: package
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     permissions:
@@ -57,7 +85,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy staged partition
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
 

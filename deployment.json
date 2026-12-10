@@ -1,1 +1,12 @@
-{"site":"meadow-market-littles","canonicalUrl":"https://sponsorsorter.com/meadow-market-littles/","baselineOnly":true}
+{
+  "site": "meadow-market-littles",
+  "input": {
+    "kind": "actions",
+    "id": 16363088929,
+    "bytes": 294451338,
+    "sha256": "6e493e003e6084750cc4ddfd9b423a7d7de955ba2117750a3fcda644e414a611"
+  },
+  "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
+  "release_tag": "baseline-1c4",
+  "overlays": []
+}
