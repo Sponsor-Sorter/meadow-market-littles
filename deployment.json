@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "candidate145-16a89f94",
+  "release_tag": "candidate146-e6b40063",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -43,11 +43,11 @@
     },
     {
       "path": "index.html",
-      "commit": "16a89f943f0395cb780c2e4b0d6f279f21f594ee",
+      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
       "old_sha256": "cdc3de043abbb24ca2d0b2dd8cc962faa70151976355d183b3675d900c6a40d7",
       "bytes": 24829,
-      "sha256": "7c0811440c79a14ed7d8a3004143c2bdb236df20e8ff83023dacf5c3671c9c93",
-      "git_blob_sha": "c3a79da7d7741c5b3ed7f6087dcb2ca303e09d15"
+      "sha256": "4b17593c5abc2abe5a2a874f03c61b3773f245f979b6ce103aa1f4d2aee325cd",
+      "git_blob_sha": "1b25e6d0e3ff403d85917e5530d54d7b12dcd20c"
     },
     {
       "path": "pip-day.js",
@@ -59,11 +59,11 @@
     },
     {
       "path": "sw.js",
-      "commit": "16a89f943f0395cb780c2e4b0d6f279f21f594ee",
+      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
       "old_sha256": "1f9f0609c24fa1c7cfb6e387abce7dd571bd3275c5f61f532e3f43a7f4c16222",
       "bytes": 112429,
-      "sha256": "347473120ae0284e672d72a1a854790fe2f922649766289911f7d15864a658e9",
-      "git_blob_sha": "3c75ce94334c85454044d0735576bf781148fb7b"
+      "sha256": "3e7b91c7c03e54625a7acd28f9c4b0e00cecf7eb02d83e5b4ca20069390bfd28",
+      "git_blob_sha": "c1095d329082e00d7600a3d6a0cda50a08555eb9"
     },
     {
       "path": "together.js",
@@ -75,11 +75,11 @@
     },
     {
       "path": "app.js",
-      "commit": "16a89f943f0395cb780c2e4b0d6f279f21f594ee",
+      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
       "old_sha256": "cdd1158b2f6e21d0d20065f13970d0d070bbcb3e4fae399225bf3d5757172a76",
       "bytes": 24681,
-      "sha256": "fddd09cd16af4710b5a50da33726db1cce1046f5f5b8d4a05d1b0b35b46c0a92",
-      "git_blob_sha": "0c10b36ba7e05a68ab7ee6c9698a58931ecbcc93"
+      "sha256": "6b9f3b609237057ff4f3be2e33f0ea92a7127fe5453b58750bf800b7a6f211d1",
+      "git_blob_sha": "9d4b5937210a88324434636acdd551bd9d79b7b1"
     },
     {
       "path": "together.css",
@@ -155,11 +155,11 @@
     },
     {
       "path": "hub.js",
-      "commit": "16a89f943f0395cb780c2e4b0d6f279f21f594ee",
+      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
       "old_sha256": "76b7f47a1fda1d39c41d3cda9305edab26daa7f3108e7961d441156b19c60a14",
-      "bytes": 30647,
-      "sha256": "41b4bc9eba05ae3e92ae3f80b35c31ae3e2e595be7532463a2312c5ac59ed144",
-      "git_blob_sha": "fb2dca55a613eefea4b5ca199c7ffec77c9ee98e"
+      "bytes": 30796,
+      "sha256": "bb62913fe1a4f3dfda517d1dcc524054fd2f11bad87a8b287a2ff66e9539834a",
+      "git_blob_sha": "80c2c3a4453ef80fa24c15d287c20d3e8060e55c"
     },
     {
       "path": "kitchen-core.js",
@@ -176,6 +176,14 @@
       "bytes": 7809,
       "sha256": "6795ef5b73c85a5e04bdaaa1b40242607970d79d938735912cd51529c9fb2d74",
       "git_blob_sha": "b4dcf07349516f22730dff88f507d0355245727f"
+    },
+    {
+      "path": "hub.css",
+      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
+      "old_sha256": "0c3d0bdb6739b26f1fefd5fad3e82620c3ddf3c0564bc9833ab8d6a61e95d36a",
+      "bytes": 11592,
+      "sha256": "c3106ea6cf348d6d34bbff6a91cfaf6c52c5fd4ed69cbd7eb274b3e387f6641e",
+      "git_blob_sha": "ab7bc48f2098ee8ee574f318a90ccd31156f2214"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
