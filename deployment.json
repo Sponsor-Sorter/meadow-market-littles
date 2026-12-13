@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "candidate144-26255c15",
+  "release_tag": "public144-26255c15",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -136,6 +136,14 @@
       "bytes": 3114,
       "sha256": "b149c9c59f6210db0c910fd581bdadd590978fada645e29d8c880e3d08a4d1ac",
       "git_blob_sha": "a8c199ea77b02005c6ab388f05c4883a286d1cf5"
+    },
+    {
+      "path": "release.json",
+      "commit": "26255c1509524bcb14d967809bfd10516da8b095",
+      "old_sha256": "77ff5f8363bd69f58cbe5ac115e5c54ffc898d7102b00659524f24daf5107f1a",
+      "bytes": 132,
+      "sha256": "6e52ea5fa0e2a9bfd28ece6d897e5e24754226760856c42cde015521e55e0f85",
+      "git_blob_sha": "08ba1e7386faf76e7c962a12cb8a17319d461d1d"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
