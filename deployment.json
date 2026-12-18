@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "candidate150-bb40f4a9",
+  "release_tag": "candidate151-97c2dc64",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -43,11 +43,11 @@
     },
     {
       "path": "index.html",
-      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
+      "commit": "97c2dc644140db1656713007784da0636234f0a4",
       "old_sha256": "cdc3de043abbb24ca2d0b2dd8cc962faa70151976355d183b3675d900c6a40d7",
       "bytes": 24837,
-      "sha256": "1c224dafc2594462ab204b846fa163edfb537b1cd9f4503b764701bf8a3185f7",
-      "git_blob_sha": "e9206407bf85596f323ad62f28dad5437ef1b8b5"
+      "sha256": "f6ec6fc13acf3a752741a0d28d836b02b632103116b47218370b2287f891c497",
+      "git_blob_sha": "9e26c4f02f3bc8af5a9af5dc98603749a830e98f"
     },
     {
       "path": "pip-day.js",
@@ -59,11 +59,11 @@
     },
     {
       "path": "sw.js",
-      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
+      "commit": "97c2dc644140db1656713007784da0636234f0a4",
       "old_sha256": "1f9f0609c24fa1c7cfb6e387abce7dd571bd3275c5f61f532e3f43a7f4c16222",
       "bytes": 112453,
-      "sha256": "79bf2a433e63eba3632010339b67f8c802da8f2397063c7780cd66841580e4fd",
-      "git_blob_sha": "a6e8bb3e91e8cb8244cee9e64dde0df20c62efda"
+      "sha256": "110e9b63c5ad9e82bd1dd524c75bd3880c089c1f38e84b63cd688ed56bd5943e",
+      "git_blob_sha": "2cb623541a119f8dcf85fccd9343a8149b3b4d49"
     },
     {
       "path": "together.js",
@@ -75,11 +75,11 @@
     },
     {
       "path": "app.js",
-      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
+      "commit": "97c2dc644140db1656713007784da0636234f0a4",
       "old_sha256": "cdd1158b2f6e21d0d20065f13970d0d070bbcb3e4fae399225bf3d5757172a76",
       "bytes": 24869,
-      "sha256": "9c9c547941522aadefd24be927097fb262f3c4dd83d3ffd988851011fe041bc5",
-      "git_blob_sha": "b6c8538fb66de2de3b4c00294198f2167875d2b5"
+      "sha256": "acc243abc96eb8420b3df5a03074a54c5e84f378902183862a6cdd7a27b61c04",
+      "git_blob_sha": "6b01af24d99792b13b42f6d0e5d877a81000a2eb"
     },
     {
       "path": "together.css",
@@ -179,11 +179,11 @@
     },
     {
       "path": "hub.css",
-      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "commit": "97c2dc644140db1656713007784da0636234f0a4",
       "old_sha256": "0c3d0bdb6739b26f1fefd5fad3e82620c3ddf3c0564bc9833ab8d6a61e95d36a",
-      "bytes": 12137,
-      "sha256": "6ad4d31e48b6a4c324d559ea01ed55c887538fc5c3a2461804b79508d083831f",
-      "git_blob_sha": "b9d75a7905984a2334a234284d5beabe75167e39"
+      "bytes": 12547,
+      "sha256": "bdad2792aea355946d7828bb278af4ba088fd708391d0db1e6977e6713df5aa4",
+      "git_blob_sha": "2722ee65fbb7d745a2a2de6a11c709afa35e3dac"
     },
     {
       "path": "privacy.html",
