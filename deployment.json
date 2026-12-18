@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "candidate147-14cff264",
+  "release_tag": "candidate149-afb6e6a7",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -43,11 +43,11 @@
     },
     {
       "path": "index.html",
-      "commit": "14cff264a32f43c75906832225a182749ff42603",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
       "old_sha256": "cdc3de043abbb24ca2d0b2dd8cc962faa70151976355d183b3675d900c6a40d7",
-      "bytes": 24829,
-      "sha256": "77fc86324ebdc10b04b9b56ed83d77e9941808e30cd4860f35e1066e30b8337f",
-      "git_blob_sha": "d2cbb76303196122d03690ca7f3479450a32d854"
+      "bytes": 24837,
+      "sha256": "2c2bf7aad84fccd5fce5bc196876f01199d640784506363eec4eac8a01f43bfe",
+      "git_blob_sha": "63c9a65930ccd3b985a79ddf8e53384febed7994"
     },
     {
       "path": "pip-day.js",
@@ -59,11 +59,11 @@
     },
     {
       "path": "sw.js",
-      "commit": "14cff264a32f43c75906832225a182749ff42603",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
       "old_sha256": "1f9f0609c24fa1c7cfb6e387abce7dd571bd3275c5f61f532e3f43a7f4c16222",
-      "bytes": 112429,
-      "sha256": "7549151a291c09265b7db59281cfde4c01bbb08c9020b9761c2e51441cc0e68b",
-      "git_blob_sha": "867a57d3db2748c14eaef1b2d601e7c9ca1a271e"
+      "bytes": 112453,
+      "sha256": "8d9a65280575b52a1b3ed53c685193bbe6324e19a3d63535a06d638ba197d4ff",
+      "git_blob_sha": "3aabf9666cb6a2b6e934dd1506cf6c8e7fd28aeb"
     },
     {
       "path": "together.js",
@@ -75,11 +75,11 @@
     },
     {
       "path": "app.js",
-      "commit": "14cff264a32f43c75906832225a182749ff42603",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
       "old_sha256": "cdd1158b2f6e21d0d20065f13970d0d070bbcb3e4fae399225bf3d5757172a76",
-      "bytes": 24681,
-      "sha256": "4af9f102c77302971b83d27812c8947a2d0ea69ab4f9be9673f9581883de0a76",
-      "git_blob_sha": "ac5249cd06f0884d609ca7e9fd618bc072de9790"
+      "bytes": 24869,
+      "sha256": "1af0423e6cf8634b81e5281601bacb2db8a91691040c6f51fc448ec18d810e03",
+      "git_blob_sha": "bec6e7c6b386a86ad6271234e202aae6de2152e3"
     },
     {
       "path": "together.css",
@@ -155,11 +155,11 @@
     },
     {
       "path": "hub.js",
-      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
       "old_sha256": "76b7f47a1fda1d39c41d3cda9305edab26daa7f3108e7961d441156b19c60a14",
-      "bytes": 30796,
-      "sha256": "bb62913fe1a4f3dfda517d1dcc524054fd2f11bad87a8b287a2ff66e9539834a",
-      "git_blob_sha": "80c2c3a4453ef80fa24c15d287c20d3e8060e55c"
+      "bytes": 33425,
+      "sha256": "e2817680bf09ab5030fffdc360b3ac052b5f0d67aeacb0eb0a5a4340cf572113",
+      "git_blob_sha": "be419cf6688eccc284226282656bceeedcad1249"
     },
     {
       "path": "kitchen-core.js",
@@ -179,11 +179,67 @@
     },
     {
       "path": "hub.css",
-      "commit": "e6b40063d7b105bac28ffe51fd690c33e09801ec",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
       "old_sha256": "0c3d0bdb6739b26f1fefd5fad3e82620c3ddf3c0564bc9833ab8d6a61e95d36a",
-      "bytes": 11592,
-      "sha256": "c3106ea6cf348d6d34bbff6a91cfaf6c52c5fd4ed69cbd7eb274b3e387f6641e",
-      "git_blob_sha": "ab7bc48f2098ee8ee574f318a90ccd31156f2214"
+      "bytes": 12137,
+      "sha256": "6ad4d31e48b6a4c324d559ea01ed55c887538fc5c3a2461804b79508d083831f",
+      "git_blob_sha": "b9d75a7905984a2334a234284d5beabe75167e39"
+    },
+    {
+      "path": "privacy.html",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "da2cb41eaffeb9336d7fb69b7f197bed570fe63d33d8b7e3494dd917cdb4361f",
+      "bytes": 6543,
+      "sha256": "758f354a8cbb7448d32652de1312b69d0f97989f16f5030356d06a834edd8c76",
+      "git_blob_sha": "ff623b32e161c796b81b1420f051954f54db0242"
+    },
+    {
+      "path": "scene-ads.js",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "e7077934b68fa93e843c10e54a0cfebc32d7412aa0235f541b722e7c8932e45e",
+      "bytes": 6305,
+      "sha256": "3ea792da8c67ce00476bdf0a5e1640b01f14264bdbac8f1691a32d6adaf4c353",
+      "git_blob_sha": "050bda78bdfae6af6720ba90de71c98eeac9591f"
+    },
+    {
+      "path": "reviews.js",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "d13379325130b3b08e0d5bba23f3ccc3bff9aabf873d9cd7daaf5d9ca461c486",
+      "bytes": 14665,
+      "sha256": "36eec0485c0265e34a845a38d834f2d4db00fe0ec1b5759e1ee55a68962dfc11",
+      "git_blob_sha": "2f102016eb9e317be440affa034c7641aa11955c"
+    },
+    {
+      "path": "reviews.css",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "bfffa7beb072fa2468f878898a2a94acc81661fea1498b29c18355f207c8524c",
+      "bytes": 9069,
+      "sha256": "bab63b86cf86665f9c6686bb4d5ce107faaee97e8bee9999216e68dac49dac95",
+      "git_blob_sha": "fafdf289b67f840d18e2e3af68fc9e23959bb3cc"
+    },
+    {
+      "path": "commerce.js",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "90d056d948c98ada552b74f03660f5fdaccfb84b0ae5408fff710fb286301b2d",
+      "bytes": 24983,
+      "sha256": "9959dc5035d7ef4232d4e6dec39f04aa652a8a802d9ec81bb6964c19c6c1cb28",
+      "git_blob_sha": "3c100c1a8acdad0101409ae53e6d1930e3f33eb4"
+    },
+    {
+      "path": "littles-cloud.js",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "3adf6cc05bc7601bdaf5cfa7e63c5296452ad58f1dd350f81c9302e4ec0b77e7",
+      "bytes": 37188,
+      "sha256": "9403524f8f8639089bd8c1f8dd669f89025bb94971ccceb91aacee9f21c9a37b",
+      "git_blob_sha": "08d548b80647857897403f85dd3ea139c5f516c8"
+    },
+    {
+      "path": "hub-life.js",
+      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "old_sha256": "778c05046806ce1ab7b0148c4484fc2d78aa848f4082f1e799660408505dd682",
+      "bytes": 6171,
+      "sha256": "e99a2c239741096a4ce6f70d794e5fb89383f8540923a6d16220bed334dfbe38",
+      "git_blob_sha": "f23926f5d7a544a26ff6f360518abba0692b0137"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
