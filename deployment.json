@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "candidate149-afb6e6a7",
+  "release_tag": "candidate150-bb40f4a9",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -43,11 +43,11 @@
     },
     {
       "path": "index.html",
-      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
       "old_sha256": "cdc3de043abbb24ca2d0b2dd8cc962faa70151976355d183b3675d900c6a40d7",
       "bytes": 24837,
-      "sha256": "2c2bf7aad84fccd5fce5bc196876f01199d640784506363eec4eac8a01f43bfe",
-      "git_blob_sha": "63c9a65930ccd3b985a79ddf8e53384febed7994"
+      "sha256": "1c224dafc2594462ab204b846fa163edfb537b1cd9f4503b764701bf8a3185f7",
+      "git_blob_sha": "e9206407bf85596f323ad62f28dad5437ef1b8b5"
     },
     {
       "path": "pip-day.js",
@@ -59,11 +59,11 @@
     },
     {
       "path": "sw.js",
-      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
       "old_sha256": "1f9f0609c24fa1c7cfb6e387abce7dd571bd3275c5f61f532e3f43a7f4c16222",
       "bytes": 112453,
-      "sha256": "8d9a65280575b52a1b3ed53c685193bbe6324e19a3d63535a06d638ba197d4ff",
-      "git_blob_sha": "3aabf9666cb6a2b6e934dd1506cf6c8e7fd28aeb"
+      "sha256": "79bf2a433e63eba3632010339b67f8c802da8f2397063c7780cd66841580e4fd",
+      "git_blob_sha": "a6e8bb3e91e8cb8244cee9e64dde0df20c62efda"
     },
     {
       "path": "together.js",
@@ -75,11 +75,11 @@
     },
     {
       "path": "app.js",
-      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
       "old_sha256": "cdd1158b2f6e21d0d20065f13970d0d070bbcb3e4fae399225bf3d5757172a76",
       "bytes": 24869,
-      "sha256": "1af0423e6cf8634b81e5281601bacb2db8a91691040c6f51fc448ec18d810e03",
-      "git_blob_sha": "bec6e7c6b386a86ad6271234e202aae6de2152e3"
+      "sha256": "9c9c547941522aadefd24be927097fb262f3c4dd83d3ffd988851011fe041bc5",
+      "git_blob_sha": "b6c8538fb66de2de3b4c00294198f2167875d2b5"
     },
     {
       "path": "together.css",
@@ -195,11 +195,11 @@
     },
     {
       "path": "scene-ads.js",
-      "commit": "afb6e6a7d0dff083c67b3f55f933a0a55bfdf49a",
+      "commit": "bb40f4a97166ef51996168d57687b4fc96199a02",
       "old_sha256": "e7077934b68fa93e843c10e54a0cfebc32d7412aa0235f541b722e7c8932e45e",
-      "bytes": 6305,
-      "sha256": "3ea792da8c67ce00476bdf0a5e1640b01f14264bdbac8f1691a32d6adaf4c353",
-      "git_blob_sha": "050bda78bdfae6af6720ba90de71c98eeac9591f"
+      "bytes": 7176,
+      "sha256": "37b342802c7b884ff80909e71e8aec14881b1221de999c5e723dce279ea8e38d",
+      "git_blob_sha": "7d2e02eda957c36a58d1c78faddd57305262ece5"
     },
     {
       "path": "reviews.js",
