@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "public155-34407178",
+  "release_tag": "staged156-2dd5dbdd",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -43,11 +43,11 @@
     },
     {
       "path": "index.html",
-      "commit": "3440717857312d36c1b1804107724f3f67409df8",
+      "commit": "2dd5dbdd1000526ae0cb3e1c3887ad850713ef09",
       "old_sha256": "cdc3de043abbb24ca2d0b2dd8cc962faa70151976355d183b3675d900c6a40d7",
       "bytes": 24817,
-      "sha256": "93b478333984b7a1f8bea7fda1f6bf00aaae552df42943b5837675dc023464c7",
-      "git_blob_sha": "6517e97c2f75d228e19358f6df5c2f7a8a59bf58"
+      "sha256": "6456fc9ba3b39db919d219fbbefc42c2227df499f0ee54fa003bfaf7382ff239",
+      "git_blob_sha": "d31a1dc968fd9457b0e28af11af38457f4331d24"
     },
     {
       "path": "pip-day.js",
@@ -59,11 +59,11 @@
     },
     {
       "path": "sw.js",
-      "commit": "3440717857312d36c1b1804107724f3f67409df8",
+      "commit": "2dd5dbdd1000526ae0cb3e1c3887ad850713ef09",
       "old_sha256": "1f9f0609c24fa1c7cfb6e387abce7dd571bd3275c5f61f532e3f43a7f4c16222",
       "bytes": 112393,
-      "sha256": "9e6d54b4221021ffeab4bb11d5f75acd2881fc076faca45f0471c2ef4eb199f1",
-      "git_blob_sha": "3eae8861e1e3d208223472d8342b03d186f239cc"
+      "sha256": "f43e3d125e211f7b3802088b4689d112b7ecc99b8479ccff760e7a2bc91dda3e",
+      "git_blob_sha": "7fc713cc21a07723d445f17588841a7aa7dfd063"
     },
     {
       "path": "together.js",
@@ -75,11 +75,11 @@
     },
     {
       "path": "app.js",
-      "commit": "3440717857312d36c1b1804107724f3f67409df8",
+      "commit": "2dd5dbdd1000526ae0cb3e1c3887ad850713ef09",
       "old_sha256": "cdd1158b2f6e21d0d20065f13970d0d070bbcb3e4fae399225bf3d5757172a76",
       "bytes": 25491,
-      "sha256": "349ce6f7de0d4fa5e0ff6e98b9f0b579cc0140afb6467605d5f07ce4b7a9ee02",
-      "git_blob_sha": "58e3ebceb024733130331b7357d56c27eee3e3d6"
+      "sha256": "79757d967e511fbaf3ad1ebb54ea911eded8a89ab880ddb19bf42c4f0e4510c6",
+      "git_blob_sha": "b06af6e12d6fbb775a40990b88a2741d9eb035f0"
     },
     {
       "path": "together.css",
@@ -147,11 +147,11 @@
     },
     {
       "path": "littles-cloud.js",
-      "commit": "3440717857312d36c1b1804107724f3f67409df8",
+      "commit": "2dd5dbdd1000526ae0cb3e1c3887ad850713ef09",
       "old_sha256": "3adf6cc05bc7601bdaf5cfa7e63c5296452ad58f1dd350f81c9302e4ec0b77e7",
-      "bytes": 40570,
-      "sha256": "2b3766595f69b1c2632aef76f0a12c6bc772df91c185fb55fef6f69e384de7a8",
-      "git_blob_sha": "0c287e659da7ec071dac5ad7840cdc81cf560482"
+      "bytes": 45361,
+      "sha256": "f13ffd2e79d62b86c334e7131364a13216d1817c09202d66cd3aa7e45633fa48",
+      "git_blob_sha": "8e3b0594fe29c967aaedff73dd5fe6554d0de77d"
     },
     {
       "path": "privacy.html",
