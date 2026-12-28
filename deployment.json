@@ -7,7 +7,7 @@
     "sha256": "d5e31d9e2fb8fbeccbdad1dccb35ffe6a1ef9d0fac6a24189a2c9eb99bf079c5"
   },
   "input_integrity_sha256": "5e00344fc251433c2dbec8fd60556a004adc01396c302696db6b5d8aa83ab617",
-  "release_tag": "staged156-2dd5dbdd",
+  "release_tag": "public156-2dd5dbdd",
   "overlays": [
     {
       "path": "animal-care.js",
@@ -139,11 +139,11 @@
     },
     {
       "path": "release.json",
-      "commit": "3440717857312d36c1b1804107724f3f67409df8",
+      "commit": "2dd5dbdd1000526ae0cb3e1c3887ad850713ef09",
       "old_sha256": "77ff5f8363bd69f58cbe5ac115e5c54ffc898d7102b00659524f24daf5107f1a",
-      "bytes": 128,
-      "sha256": "a7e872ec49fdb07b663f3a7d5dfa4a5a16fa440f00c79dd2f5da90e6741cfad0",
-      "git_blob_sha": "c7787d060afe999a21b344fdd03e26bba9efb9e2"
+      "bytes": 110,
+      "sha256": "e4043ae1344cd61139fa3d4efd048c7081c49c6d525d896cef2fcf05912303ea",
+      "git_blob_sha": "20099b6389c5c23891e4a32584d6216a42de6268"
     },
     {
       "path": "littles-cloud.js",
